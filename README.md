@@ -1,8 +1,11 @@
 ## Sistem Manajemen Data Mahasiswa (Java Swing GUI + CSV)
 
 Identitas 
+
 Nama: Muhammad Azzam Al Farizi
+
 NIM: L0125023
+
 Kelas: C
 
 ---
